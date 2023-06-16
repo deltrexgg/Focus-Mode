@@ -1,0 +1,11 @@
+{
+    "name": "Focus Mode",
+    "version": "1.0.0",
+    "description": "Time to hustle",
+    "manifest_version": 3,
+    "author": "Deltrex",
+    "action":{
+        "default_popup": "index.html",
+        "default_title": ""
+    }
+}
