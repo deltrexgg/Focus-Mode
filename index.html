@@ -7,19 +7,44 @@
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css">
     
-    <style media="screen" src="style.css"></style> 
+    <link rel="stylesheet" href="style.css"> 
 </head>
 <body>
-<h3>FOCUS MODE</h3>
+<h1>FOCUS MODE</h1>
+
+<!-- blocking container -->
+
+<div id="toblock">
+    <button id="push">Block</button>
     <div class="container">
-        <div id="toblock">
-            <button id="push">BLOCK +</button>
-            <input type="text" placeholder="WEBSITE TO BLOCK">
+        
+            <input type="text" id="toblock" placeholder="WEBSITE TO BLOCK">
             
         </div>
 
         <div id="tounblock"></div>
     </div>
+
+
+<!-- timer container -->
+
+    <div id="timer">
+
+       <div id="timeDisplay">00:00</div>
+
+       <button id="setbtn">Set</button>
+
+       <button id="resetbtn">Reset</button>
+
+    </div>
+
+<!-- quote container -->
+
+    <div id ="quote">"Live life to the fullest , and focus on the positive "
+        <p>-Matt Cameron</p>
+    </div>
+
+    
 
     <script type="text/javascript" src="index.js"></script>
 </body>
