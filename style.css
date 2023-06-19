@@ -1,3 +1,130 @@
-h3{
-  position:relative;
+body{
+  background-color: #ce0606;
+  margin: auto;
+  width: 50%;
+  text-align: center;
 }
+h1{
+  color: white;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  margin: 50px;
+}
+
+
+
+/* containers */
+
+.container{
+  background-color: rgb(88, 5, 127);
+  border-radius: 20px;
+  box-shadow: 7px 8px 50px;
+  padding-top: 30px;
+  padding-bottom: 40px;
+  font-weight:900;
+  width: 600px;
+  position: relative;
+}
+
+#timer{
+  background-color: rgb(88, 5, 127);
+  width: 600px;
+  height: 100px;
+  border-radius: 20px;
+  box-shadow: 7px 8px 50px;
+  padding-top: 30px;
+  align-content:space-between;
+  font-weight:900;
+  right: 8vw;
+}
+
+#quote{
+  background-color: rgb(232, 156, 25);
+  border-radius: 20px;
+  box-shadow: 7px 8px 50px;
+  padding-top: 30px;
+  padding-bottom: 40px;
+  font-weight:900;
+  height: 200px;
+  width: 400px;
+  padding: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* button part */
+
+#push{
+  height: 40px;
+  width: 100px;
+  border-radius: 18px;
+  font: 20px bolder;
+  background: rgb(199, 56, 56);
+  color: rgb(239, 236, 236);
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  cursor: pointer;
+}
+
+
+input{
+  height: 35px;
+  width: 300px;
+  border-radius: 15px;
+  font:10px
+  padding: 10px;
+  text-align: center;
+  position: relative;
+  margin-right: 30%;
+  float: left;
+}
+
+#toUnblock{
+  height: 40px;
+  width: 100px;
+  border-radius: 18px;
+  font: 20px bolder;
+  background: rgb(52, 157, 243);
+  color: rgb(255, 243, 243);
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  cursor: pointer;
+}
+
+/* timer part */
+
+#timeDisplay{
+  font-size: 50px;
+  color: rgb(253, 253, 253);
+  font-family :'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  float: left;
+  margin-left: 30px;
+  
+}
+
+
+#resetbtn{
+  height: 40px;
+  width: 100px;
+  float:left;
+  position:absolute;
+  font: bolder;
+  border-radius: 18px;
+  font: 20px bolder;
+  background: rgb(253, 253, 253);
+  color: rgb(24, 23, 23);
+  font-family :'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#setbtn{
+  height: 40px;
+  width: 100px;
+  margin-right: 50px;
+  border-radius: 18px;
+  font: 20px bolder;
+  background: rgb(52, 243, 93);
+  color: rgb(255, 255, 255);
+  font-family :'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+
+
+
